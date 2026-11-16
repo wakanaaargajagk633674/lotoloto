@@ -2,24 +2,24 @@
   "game": "loto7",
   "latestDraw": {
     "game": "loto7",
-    "drawNumber": 702,
-    "drawDate": "2026-11-06",
+    "drawNumber": 703,
+    "drawDate": "2026-11-13",
     "dayOfWeek": "金",
     "mainNumbers": [
-      1,
-      5,
+      7,
+      9,
       11,
-      14,
-      16,
-      30,
-      36
+      15,
+      26,
+      31,
+      34
     ],
     "bonusNumbers": [
-      10,
-      28
+      27,
+      30
     ],
     "salesAmount": null,
-    "carryoverAmount": 684155655,
+    "carryoverAmount": 1164184130,
     "prizeTiers": [
       {
         "tier": 1,
@@ -28,35 +28,91 @@
       },
       {
         "tier": 2,
-        "winners": 7,
-        "prizeYen": 7649700
+        "winners": 17,
+        "prizeYen": 3338100
       },
       {
         "tier": 3,
-        "winners": 86,
-        "prizeYen": 717200
+        "winners": 173,
+        "prizeYen": 377800
       },
       {
         "tier": 4,
-        "winners": 4742,
-        "prizeYen": 7800
+        "winners": 7622,
+        "prizeYen": 5100
       },
       {
         "tier": 5,
-        "winners": 82291,
-        "prizeYen": 1500
+        "winners": 112162,
+        "prizeYen": 1100
       },
       {
         "tier": 6,
-        "winners": 154594,
-        "prizeYen": 1000
+        "winners": 180625,
+        "prizeYen": 900
       }
     ],
     "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-    "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-    "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+    "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+    "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
   },
   "recentDraws": [
+    {
+      "game": "loto7",
+      "drawNumber": 703,
+      "drawDate": "2026-11-13",
+      "dayOfWeek": "金",
+      "mainNumbers": [
+        7,
+        9,
+        11,
+        15,
+        26,
+        31,
+        34
+      ],
+      "bonusNumbers": [
+        27,
+        30
+      ],
+      "salesAmount": null,
+      "carryoverAmount": 1164184130,
+      "prizeTiers": [
+        {
+          "tier": 1,
+          "winners": 0,
+          "prizeYen": 0
+        },
+        {
+          "tier": 2,
+          "winners": 17,
+          "prizeYen": 3338100
+        },
+        {
+          "tier": 3,
+          "winners": 173,
+          "prizeYen": 377800
+        },
+        {
+          "tier": 4,
+          "winners": 7622,
+          "prizeYen": 5100
+        },
+        {
+          "tier": 5,
+          "winners": 112162,
+          "prizeYen": 1100
+        },
+        {
+          "tier": 6,
+          "winners": 180625,
+          "prizeYen": 900
+        }
+      ],
+      "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
+    },
     {
       "game": "loto7",
       "drawNumber": 702,
@@ -110,8 +166,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -166,8 +222,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -222,8 +278,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -278,8 +334,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -334,8 +390,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -390,8 +446,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -446,8 +502,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -502,8 +558,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -558,8 +614,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -614,8 +670,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -670,8 +726,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -726,8 +782,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -782,8 +838,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -838,8 +894,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -894,8 +950,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -950,8 +1006,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1006,8 +1062,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1062,8 +1118,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1118,8 +1174,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1174,8 +1230,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1230,8 +1286,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1286,8 +1342,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1342,8 +1398,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1398,8 +1454,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1454,8 +1510,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1510,8 +1566,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1566,8 +1622,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1622,8 +1678,8 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     },
     {
       "game": "loto7",
@@ -1678,67 +1734,11 @@
         }
       ],
       "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
-    },
-    {
-      "game": "loto7",
-      "drawNumber": 673,
-      "drawDate": "2026-04-17",
-      "dayOfWeek": "金",
-      "mainNumbers": [
-        6,
-        9,
-        10,
-        12,
-        16,
-        24,
-        32
-      ],
-      "bonusNumbers": [
-        17,
-        19
-      ],
-      "salesAmount": null,
-      "carryoverAmount": 433409850,
-      "prizeTiers": [
-        {
-          "tier": 1,
-          "winners": 0,
-          "prizeYen": 0
-        },
-        {
-          "tier": 2,
-          "winners": 6,
-          "prizeYen": 8471200
-        },
-        {
-          "tier": 3,
-          "winners": 116,
-          "prizeYen": 504700
-        },
-        {
-          "tier": 4,
-          "winners": 6477,
-          "prizeYen": 5400
-        },
-        {
-          "tier": 5,
-          "winners": 91357,
-          "prizeYen": 1300
-        },
-        {
-          "tier": 6,
-          "winners": 148579,
-          "prizeYen": 900
-        }
-      ],
-      "source": "sougaku:data\\raw\\loto7\\extracted\\loto7.csv",
-      "sourceDownloadedAt": "2026-11-13T02:28:13.812Z",
-      "sourceHash": "1a415e8a64a824322ff5bd2348ebc6c65787227d11cf3ef4c669985e9eb69041"
+      "sourceDownloadedAt": "2026-11-16T05:04:37.976Z",
+      "sourceHash": "750adc5dfdf1d142f5360e159ad1fe819c0b50f1be8dd0ce77e55263e62b8eec"
     }
   ],
-  "drawCount": 702,
+  "drawCount": 703,
   "numberAnalysis": [
     {
       "number": 1,
@@ -1748,7 +1748,7 @@
       "recent100Frequency": 22,
       "recent300Frequency": 58,
       "lastSeenDraw": 702,
-      "lastSeenGap": 0,
+      "lastSeenGap": 1,
       "averageGap": 5.320610687022901,
       "maxGap": 21
     },
@@ -1758,9 +1758,9 @@
       "recent30Frequency": 4,
       "recent50Frequency": 6,
       "recent100Frequency": 17,
-      "recent300Frequency": 51,
+      "recent300Frequency": 50,
       "lastSeenDraw": 701,
-      "lastSeenGap": 1,
+      "lastSeenGap": 2,
       "averageGap": 6.069565217391304,
       "maxGap": 22
     },
@@ -1772,7 +1772,7 @@
       "recent100Frequency": 15,
       "recent300Frequency": 50,
       "lastSeenDraw": 701,
-      "lastSeenGap": 1,
+      "lastSeenGap": 2,
       "averageGap": 5.704918032786885,
       "maxGap": 20
     },
@@ -1781,10 +1781,10 @@
       "totalFrequency": 138,
       "recent30Frequency": 2,
       "recent50Frequency": 8,
-      "recent100Frequency": 16,
+      "recent100Frequency": 15,
       "recent300Frequency": 52,
       "lastSeenDraw": 689,
-      "lastSeenGap": 13,
+      "lastSeenGap": 14,
       "averageGap": 4.992700729927007,
       "maxGap": 23
     },
@@ -1796,32 +1796,32 @@
       "recent100Frequency": 16,
       "recent300Frequency": 54,
       "lastSeenDraw": 702,
-      "lastSeenGap": 0,
+      "lastSeenGap": 1,
       "averageGap": 5.906779661016949,
       "maxGap": 25
     },
     {
       "number": 6,
       "totalFrequency": 132,
-      "recent30Frequency": 9,
-      "recent50Frequency": 16,
+      "recent30Frequency": 8,
+      "recent50Frequency": 15,
       "recent100Frequency": 22,
-      "recent300Frequency": 52,
+      "recent300Frequency": 51,
       "lastSeenDraw": 699,
-      "lastSeenGap": 3,
+      "lastSeenGap": 4,
       "averageGap": 5.259541984732825,
       "maxGap": 21
     },
     {
       "number": 7,
-      "totalFrequency": 133,
-      "recent30Frequency": 3,
+      "totalFrequency": 134,
+      "recent30Frequency": 4,
       "recent50Frequency": 8,
-      "recent100Frequency": 20,
-      "recent300Frequency": 56,
-      "lastSeenDraw": 692,
-      "lastSeenGap": 10,
-      "averageGap": 5.234848484848484,
+      "recent100Frequency": 21,
+      "recent300Frequency": 57,
+      "lastSeenDraw": 703,
+      "lastSeenGap": 0,
+      "averageGap": 5.2781954887218046,
       "maxGap": 22
     },
     {
@@ -1830,57 +1830,57 @@
       "recent30Frequency": 7,
       "recent50Frequency": 11,
       "recent100Frequency": 20,
-      "recent300Frequency": 62,
+      "recent300Frequency": 61,
       "lastSeenDraw": 700,
-      "lastSeenGap": 2,
+      "lastSeenGap": 3,
       "averageGap": 5.125,
       "maxGap": 34
     },
     {
       "number": 9,
-      "totalFrequency": 151,
+      "totalFrequency": 152,
       "recent30Frequency": 5,
-      "recent50Frequency": 10,
+      "recent50Frequency": 11,
       "recent100Frequency": 23,
-      "recent300Frequency": 60,
-      "lastSeenDraw": 692,
-      "lastSeenGap": 10,
-      "averageGap": 4.54,
+      "recent300Frequency": 61,
+      "lastSeenDraw": 703,
+      "lastSeenGap": 0,
+      "averageGap": 4.582781456953643,
       "maxGap": 20
     },
     {
       "number": 10,
       "totalFrequency": 134,
-      "recent30Frequency": 7,
+      "recent30Frequency": 6,
       "recent50Frequency": 10,
-      "recent100Frequency": 23,
+      "recent100Frequency": 22,
       "recent300Frequency": 53,
       "lastSeenDraw": 698,
-      "lastSeenGap": 4,
+      "lastSeenGap": 5,
       "averageGap": 5.2406015037593985,
       "maxGap": 30
     },
     {
       "number": 11,
-      "totalFrequency": 134,
-      "recent30Frequency": 5,
-      "recent50Frequency": 9,
-      "recent100Frequency": 16,
-      "recent300Frequency": 55,
-      "lastSeenDraw": 702,
+      "totalFrequency": 135,
+      "recent30Frequency": 6,
+      "recent50Frequency": 10,
+      "recent100Frequency": 17,
+      "recent300Frequency": 56,
+      "lastSeenDraw": 703,
       "lastSeenGap": 0,
-      "averageGap": 5.2556390977443606,
+      "averageGap": 5.223880597014926,
       "maxGap": 27
     },
     {
       "number": 12,
       "totalFrequency": 122,
-      "recent30Frequency": 6,
-      "recent50Frequency": 12,
+      "recent30Frequency": 5,
+      "recent50Frequency": 11,
       "recent100Frequency": 28,
-      "recent300Frequency": 63,
+      "recent300Frequency": 62,
       "lastSeenDraw": 700,
-      "lastSeenGap": 2,
+      "lastSeenGap": 3,
       "averageGap": 5.776859504132231,
       "maxGap": 28
     },
@@ -1892,7 +1892,7 @@
       "recent100Frequency": 16,
       "recent300Frequency": 63,
       "lastSeenDraw": 701,
-      "lastSeenGap": 1,
+      "lastSeenGap": 2,
       "averageGap": 4.741496598639456,
       "maxGap": 24
     },
@@ -1904,31 +1904,31 @@
       "recent100Frequency": 18,
       "recent300Frequency": 58,
       "lastSeenDraw": 702,
-      "lastSeenGap": 0,
+      "lastSeenGap": 1,
       "averageGap": 5.2556390977443606,
       "maxGap": 19
     },
     {
       "number": 15,
-      "totalFrequency": 155,
-      "recent30Frequency": 7,
-      "recent50Frequency": 9,
-      "recent100Frequency": 16,
-      "recent300Frequency": 61,
-      "lastSeenDraw": 699,
-      "lastSeenGap": 3,
-      "averageGap": 4.5,
+      "totalFrequency": 156,
+      "recent30Frequency": 8,
+      "recent50Frequency": 10,
+      "recent100Frequency": 17,
+      "recent300Frequency": 62,
+      "lastSeenDraw": 703,
+      "lastSeenGap": 0,
+      "averageGap": 4.496774193548387,
       "maxGap": 35
     },
     {
       "number": 16,
       "totalFrequency": 120,
-      "recent30Frequency": 8,
+      "recent30Frequency": 7,
       "recent50Frequency": 14,
       "recent100Frequency": 18,
       "recent300Frequency": 57,
       "lastSeenDraw": 702,
-      "lastSeenGap": 0,
+      "lastSeenGap": 1,
       "averageGap": 5.857142857142857,
       "maxGap": 31
     },
@@ -1940,7 +1940,7 @@
       "recent100Frequency": 18,
       "recent300Frequency": 59,
       "lastSeenDraw": 693,
-      "lastSeenGap": 9,
+      "lastSeenGap": 10,
       "averageGap": 5.0510948905109485,
       "maxGap": 23
     },
@@ -1952,7 +1952,7 @@
       "recent100Frequency": 20,
       "recent300Frequency": 63,
       "lastSeenDraw": 692,
-      "lastSeenGap": 10,
+      "lastSeenGap": 11,
       "averageGap": 5.015037593984962,
       "maxGap": 25
     },
@@ -1962,9 +1962,9 @@
       "recent30Frequency": 4,
       "recent50Frequency": 6,
       "recent100Frequency": 11,
-      "recent300Frequency": 57,
+      "recent300Frequency": 56,
       "lastSeenDraw": 684,
-      "lastSeenGap": 18,
+      "lastSeenGap": 19,
       "averageGap": 5.603305785123967,
       "maxGap": 24
     },
@@ -1974,9 +1974,9 @@
       "recent30Frequency": 6,
       "recent50Frequency": 8,
       "recent100Frequency": 21,
-      "recent300Frequency": 52,
+      "recent300Frequency": 51,
       "lastSeenDraw": 692,
-      "lastSeenGap": 10,
+      "lastSeenGap": 11,
       "averageGap": 5.655737704918033,
       "maxGap": 25
     },
@@ -1988,7 +1988,7 @@
       "recent100Frequency": 17,
       "recent300Frequency": 53,
       "lastSeenDraw": 701,
-      "lastSeenGap": 1,
+      "lastSeenGap": 2,
       "averageGap": 5.1940298507462686,
       "maxGap": 20
     },
@@ -2000,7 +2000,7 @@
       "recent100Frequency": 26,
       "recent300Frequency": 68,
       "lastSeenDraw": 699,
-      "lastSeenGap": 3,
+      "lastSeenGap": 4,
       "averageGap": 4.964285714285714,
       "maxGap": 20
     },
@@ -2009,22 +2009,22 @@
       "totalFrequency": 133,
       "recent30Frequency": 8,
       "recent50Frequency": 11,
-      "recent100Frequency": 22,
+      "recent100Frequency": 21,
       "recent300Frequency": 49,
       "lastSeenDraw": 701,
-      "lastSeenGap": 1,
+      "lastSeenGap": 2,
       "averageGap": 5.303030303030303,
       "maxGap": 38
     },
     {
       "number": 24,
       "totalFrequency": 129,
-      "recent30Frequency": 11,
+      "recent30Frequency": 10,
       "recent50Frequency": 14,
       "recent100Frequency": 22,
       "recent300Frequency": 50,
       "lastSeenDraw": 701,
-      "lastSeenGap": 1,
+      "lastSeenGap": 2,
       "averageGap": 5.4609375,
       "maxGap": 28
     },
@@ -2032,24 +2032,24 @@
       "number": 25,
       "totalFrequency": 114,
       "recent30Frequency": 6,
-      "recent50Frequency": 10,
+      "recent50Frequency": 9,
       "recent100Frequency": 13,
       "recent300Frequency": 53,
       "lastSeenDraw": 700,
-      "lastSeenGap": 2,
+      "lastSeenGap": 3,
       "averageGap": 6.061946902654867,
       "maxGap": 33
     },
     {
       "number": 26,
-      "totalFrequency": 139,
-      "recent30Frequency": 5,
+      "totalFrequency": 140,
+      "recent30Frequency": 6,
       "recent50Frequency": 7,
-      "recent100Frequency": 18,
-      "recent300Frequency": 59,
-      "lastSeenDraw": 700,
-      "lastSeenGap": 2,
-      "averageGap": 4.992753623188406,
+      "recent100Frequency": 19,
+      "recent300Frequency": 60,
+      "lastSeenDraw": 703,
+      "lastSeenGap": 0,
+      "averageGap": 4.9784172661870505,
       "maxGap": 25
     },
     {
@@ -2060,7 +2060,7 @@
       "recent100Frequency": 15,
       "recent300Frequency": 49,
       "lastSeenDraw": 691,
-      "lastSeenGap": 11,
+      "lastSeenGap": 12,
       "averageGap": 5.2615384615384615,
       "maxGap": 22
     },
@@ -2069,10 +2069,10 @@
       "totalFrequency": 132,
       "recent30Frequency": 7,
       "recent50Frequency": 9,
-      "recent100Frequency": 20,
+      "recent100Frequency": 19,
       "recent300Frequency": 52,
       "lastSeenDraw": 698,
-      "lastSeenGap": 4,
+      "lastSeenGap": 5,
       "averageGap": 5.320610687022901,
       "maxGap": 45
     },
@@ -2082,9 +2082,9 @@
       "recent30Frequency": 4,
       "recent50Frequency": 8,
       "recent100Frequency": 21,
-      "recent300Frequency": 67,
+      "recent300Frequency": 66,
       "lastSeenDraw": 699,
-      "lastSeenGap": 3,
+      "lastSeenGap": 4,
       "averageGap": 5.050724637681159,
       "maxGap": 21
     },
@@ -2092,35 +2092,35 @@
       "number": 30,
       "totalFrequency": 144,
       "recent30Frequency": 4,
-      "recent50Frequency": 7,
-      "recent100Frequency": 17,
+      "recent50Frequency": 6,
+      "recent100Frequency": 16,
       "recent300Frequency": 60,
       "lastSeenDraw": 702,
-      "lastSeenGap": 0,
+      "lastSeenGap": 1,
       "averageGap": 4.8671328671328675,
       "maxGap": 28
     },
     {
       "number": 31,
-      "totalFrequency": 136,
-      "recent30Frequency": 5,
-      "recent50Frequency": 8,
-      "recent100Frequency": 18,
-      "recent300Frequency": 57,
-      "lastSeenDraw": 694,
-      "lastSeenGap": 8,
-      "averageGap": 5.125925925925926,
+      "totalFrequency": 137,
+      "recent30Frequency": 6,
+      "recent50Frequency": 9,
+      "recent100Frequency": 19,
+      "recent300Frequency": 58,
+      "lastSeenDraw": 703,
+      "lastSeenGap": 0,
+      "averageGap": 5.154411764705882,
       "maxGap": 21
     },
     {
       "number": 32,
       "totalFrequency": 137,
-      "recent30Frequency": 5,
+      "recent30Frequency": 4,
       "recent50Frequency": 7,
       "recent100Frequency": 15,
       "recent300Frequency": 62,
       "lastSeenDraw": 697,
-      "lastSeenGap": 5,
+      "lastSeenGap": 6,
       "averageGap": 5.0661764705882355,
       "maxGap": 25
     },
@@ -2128,24 +2128,24 @@
       "number": 33,
       "totalFrequency": 117,
       "recent30Frequency": 3,
-      "recent50Frequency": 10,
+      "recent50Frequency": 9,
       "recent100Frequency": 18,
       "recent300Frequency": 51,
       "lastSeenDraw": 693,
-      "lastSeenGap": 9,
+      "lastSeenGap": 10,
       "averageGap": 5.956896551724138,
       "maxGap": 28
     },
     {
       "number": 34,
-      "totalFrequency": 145,
-      "recent30Frequency": 5,
-      "recent50Frequency": 8,
+      "totalFrequency": 146,
+      "recent30Frequency": 6,
+      "recent50Frequency": 9,
       "recent100Frequency": 24,
-      "recent300Frequency": 64,
-      "lastSeenDraw": 698,
-      "lastSeenGap": 4,
-      "averageGap": 4.840277777777778,
+      "recent300Frequency": 65,
+      "lastSeenDraw": 703,
+      "lastSeenGap": 0,
+      "averageGap": 4.841379310344828,
       "maxGap": 22
     },
     {
@@ -2156,7 +2156,7 @@
       "recent100Frequency": 21,
       "recent300Frequency": 56,
       "lastSeenDraw": 693,
-      "lastSeenGap": 9,
+      "lastSeenGap": 10,
       "averageGap": 4.935714285714286,
       "maxGap": 23
     },
@@ -2168,7 +2168,7 @@
       "recent100Frequency": 22,
       "recent300Frequency": 59,
       "lastSeenDraw": 702,
-      "lastSeenGap": 0,
+      "lastSeenGap": 1,
       "averageGap": 4.957142857142857,
       "maxGap": 18
     },
@@ -2180,7 +2180,7 @@
       "recent100Frequency": 15,
       "recent300Frequency": 55,
       "lastSeenDraw": 691,
-      "lastSeenGap": 11,
+      "lastSeenGap": 12,
       "averageGap": 5.912280701754386,
       "maxGap": 29
     }
@@ -2189,370 +2189,370 @@
     {
       "label": "3:4",
       "count": 194,
-      "rate": 0.27635327635327633
+      "rate": 0.2759601706970128
     },
     {
       "label": "4:3",
       "count": 230,
-      "rate": 0.32763532763532766
+      "rate": 0.32716927453769556
     },
     {
       "label": "5:2",
-      "count": 114,
-      "rate": 0.1623931623931624
+      "count": 115,
+      "rate": 0.16358463726884778
     },
     {
       "label": "7:0",
       "count": 6,
-      "rate": 0.008547008547008548
+      "rate": 0.008534850640113799
     },
     {
       "label": "2:5",
       "count": 110,
-      "rate": 0.15669515669515668
+      "rate": 0.15647226173541964
     },
     {
       "label": "6:1",
       "count": 27,
-      "rate": 0.038461538461538464
+      "rate": 0.03840682788051209
     },
     {
       "label": "1:6",
       "count": 20,
-      "rate": 0.02849002849002849
+      "rate": 0.02844950213371266
     },
     {
       "label": "0:7",
       "count": 1,
-      "rate": 0.0014245014245014246
+      "rate": 0.001422475106685633
     }
   ],
   "sumStats": {
-    "average": 133.4957264957265,
+    "average": 133.4950213371266,
     "median": 133,
     "min": 59,
     "max": 208,
-    "latest": 113
+    "latest": 133
   },
   "consecutiveDistribution": [
     {
       "label": "連番なし",
-      "count": 183,
-      "rate": 0.2606837606837607
+      "count": 184,
+      "rate": 0.26173541963015645
     },
     {
       "label": "2組以上",
       "count": 225,
-      "rate": 0.32051282051282054
+      "rate": 0.3200568990042674
     },
     {
       "label": "1組",
       "count": 294,
-      "rate": 0.4188034188034188
+      "rate": 0.4182076813655761
     }
   ],
   "rangeDistribution": [
     {
       "label": "1〜10",
-      "count": 1315,
-      "rate": 0.2676027676027676
+      "count": 1317,
+      "rate": 0.2676285307864255
     },
     {
       "label": "11〜20",
-      "count": 1330,
-      "rate": 0.2706552706552707
+      "count": 1332,
+      "rate": 0.2706766917293233
     },
     {
       "label": "21〜30",
-      "count": 1337,
-      "rate": 0.2720797720797721
+      "count": 1338,
+      "rate": 0.27189595610648243
     },
     {
       "label": "31〜37",
-      "count": 932,
-      "rate": 0.18966218966218967
+      "count": 934,
+      "rate": 0.18979882137776874
     }
   ],
   "lastDigitDistribution": [
     {
       "label": "0",
       "count": 401,
-      "rate": 0.08160358160358161
+      "rate": 0.08148750254013412
     },
     {
       "label": "1",
-      "count": 537,
-      "rate": 0.10927960927960928
+      "count": 539,
+      "rate": 0.10953058321479374
     },
     {
       "label": "2",
       "count": 516,
-      "rate": 0.10500610500610501
+      "rate": 0.1048567364356838
     },
     {
       "label": "3",
       "count": 521,
-      "rate": 0.10602360602360603
+      "rate": 0.1058727900833164
     },
     {
       "label": "4",
-      "count": 546,
-      "rate": 0.1111111111111111
+      "count": 547,
+      "rate": 0.1111562690510059
     },
     {
       "label": "5",
-      "count": 529,
-      "rate": 0.10765160765160765
+      "count": 530,
+      "rate": 0.10770168664905506
     },
     {
       "label": "6",
-      "count": 532,
-      "rate": 0.10826210826210826
+      "count": 533,
+      "rate": 0.10831131883763463
     },
     {
       "label": "7",
-      "count": 517,
-      "rate": 0.1052096052096052
+      "count": 518,
+      "rate": 0.10526315789473684
     },
     {
       "label": "8",
       "count": 403,
-      "rate": 0.082010582010582
+      "rate": 0.08189392399918716
     },
     {
       "label": "9",
-      "count": 412,
-      "rate": 0.08384208384208384
+      "count": 413,
+      "rate": 0.08392603129445235
     }
   ],
   "previousOverlapDistribution": [
     {
       "label": "1個",
-      "count": 298,
-      "rate": 0.42510699001426533
+      "count": 299,
+      "rate": 0.42592592592592593
     },
     {
       "label": "2個",
       "count": 190,
-      "rate": 0.2710413694721826
+      "rate": 0.2706552706552707
     },
     {
       "label": "0個",
       "count": 130,
-      "rate": 0.18544935805991442
+      "rate": 0.18518518518518517
     },
     {
       "label": "3個",
       "count": 71,
-      "rate": 0.10128388017118402
+      "rate": 0.10113960113960115
     },
     {
       "label": "4個",
       "count": 12,
-      "rate": 0.017118402282453638
+      "rate": 0.017094017094017096
     }
   ],
   "carryover": {
-    "occurrenceCount": 483,
+    "occurrenceCount": 484,
     "maxAmount": 5826847840,
-    "latestAmount": 684155655
+    "latestAmount": 1164184130
   },
   "prizeStats": [
     {
       "tier": 1,
-      "averagePrizeYen": 304414568.8162393,
+      "averagePrizeYen": 303981546.6699858,
       "maxPrizeYen": 1200000000,
-      "averageWinners": 0.698005698005698
+      "averageWinners": 0.6970128022759602
     },
     {
       "tier": 2,
-      "averagePrizeYen": 10940636.03988604,
+      "averagePrizeYen": 10929821.621621622,
       "maxPrizeYen": 167348000,
-      "averageWinners": 11.612535612535613
+      "averageWinners": 11.620199146514937
     },
     {
       "tier": 3,
-      "averagePrizeYen": 861034.0455840456,
+      "averagePrizeYen": 860346.6571834993,
       "maxPrizeYen": 1864500,
-      "averageWinners": 140.55982905982907
+      "averageWinners": 140.60597439544807
     },
     {
       "tier": 4,
-      "averagePrizeYen": 10255.555555555555,
+      "averagePrizeYen": 10248.221906116643,
       "maxPrizeYen": 18900,
-      "averageWinners": 6621.65811965812
+      "averageWinners": 6623.081081081081
     },
     {
       "tier": 5,
-      "averagePrizeYen": 1611.111111111111,
+      "averagePrizeYen": 1610.3840682788052,
       "maxPrizeYen": 2500,
-      "averageWinners": 102775.64814814815
+      "averageWinners": 102789
     },
     {
       "tier": 6,
-      "averagePrizeYen": 1009.9715099715099,
+      "averagePrizeYen": 1009.8150782361308,
       "maxPrizeYen": 1200,
-      "averageWinners": 175399.5056980057
+      "averageWinners": 175406.9388335704
     }
   ],
   "uniformity": {
-    "statistic": 28.007326007326,
+    "statistic": 28.962406015037597,
     "degreesOfFreedom": 36,
-    "pValue": 0.8269394072696072,
+    "pValue": 0.7911898008244705,
     "consistentWithUniform": true
   },
-  "estimatedTicketVolume": 7568294.930668543,
+  "estimatedTicketVolume": 7649151.6988036595,
   "popularityRegression": {
-    "observations": 702,
-    "rSquared": 0.13292718222748712,
+    "observations": 703,
+    "rSquared": 0.13302752102216409,
     "beta": [
       {
         "number": 1,
-        "beta": 0.0007791088477689623
+        "beta": 0.0007907576360278957
       },
       {
         "number": 2,
-        "beta": -0.013037920156159741
+        "beta": -0.013013811634726136
       },
       {
         "number": 3,
-        "beta": 0.0059913161107639475
+        "beta": 0.006014598490335619
       },
       {
         "number": 4,
-        "beta": 0.04936338325423749
+        "beta": 0.049370876064845776
       },
       {
         "number": 5,
-        "beta": -0.013003909822164662
+        "beta": -0.012976390685684772
       },
       {
         "number": 6,
-        "beta": 0.0058730499387385305
+        "beta": 0.005886401763549314
       },
       {
         "number": 7,
-        "beta": 0.09191966077184291
+        "beta": 0.09186799299359705
       },
       {
         "number": 8,
-        "beta": 0.05152348923402847
+        "beta": 0.05152304773410732
       },
       {
         "number": 9,
-        "beta": 0.04305006204242642
+        "beta": 0.04297998968963235
       },
       {
         "number": 10,
-        "beta": 0.02274247060129477
+        "beta": 0.022738616880691908
       },
       {
         "number": 11,
-        "beta": 0.007546446567152785
+        "beta": 0.007479199176889338
       },
       {
         "number": 12,
-        "beta": 0.01706333209756465
+        "beta": 0.017090300667839134
       },
       {
         "number": 13,
-        "beta": 0.016147429622068693
+        "beta": 0.01614719719529533
       },
       {
         "number": 14,
-        "beta": -0.025309803303271497
+        "beta": -0.025292338157407637
       },
       {
         "number": 15,
-        "beta": 0.010117466775651564
+        "beta": 0.010053855488403927
       },
       {
         "number": 16,
-        "beta": -0.044291573408323015
+        "beta": -0.04425934075190411
       },
       {
         "number": 17,
-        "beta": 0.007352833912514534
+        "beta": 0.0073574550180605285
       },
       {
         "number": 18,
-        "beta": 0.004013358545826957
+        "beta": 0.004028349156569197
       },
       {
         "number": 19,
-        "beta": -0.04843098133212708
+        "beta": -0.0484191732609449
       },
       {
         "number": 20,
-        "beta": -0.02800319523451889
+        "beta": -0.02797725486375734
       },
       {
         "number": 21,
-        "beta": -0.04748332527021507
+        "beta": -0.04747696218380758
       },
       {
         "number": 22,
-        "beta": -0.020446375193620168
+        "beta": -0.020433054732590213
       },
       {
         "number": 23,
-        "beta": 0.01589416435683278
+        "beta": 0.015918384109230167
       },
       {
         "number": 24,
-        "beta": -0.0006430147077637836
+        "beta": -0.0006149020638393171
       },
       {
         "number": 25,
-        "beta": 0.013157077098822844
+        "beta": 0.013186681850345537
       },
       {
         "number": 26,
-        "beta": -0.04253512548821466
+        "beta": -0.04259668020185241
       },
       {
         "number": 27,
-        "beta": 0.02344529090059041
+        "beta": 0.023461161682865814
       },
       {
         "number": 28,
-        "beta": 0.0020084188472594233
+        "beta": 0.0020167286509741944
       },
       {
         "number": 29,
-        "beta": -0.002273817515972156
+        "beta": -0.0022590431729330803
       },
       {
         "number": 30,
-        "beta": 0.0017481995795969143
+        "beta": 0.0017525684864747432
       },
       {
         "number": 31,
-        "beta": 0.0009465968063355013
+        "beta": 0.0008744305866655197
       },
       {
         "number": 32,
-        "beta": -0.02321785543920039
+        "beta": -0.023215386217739314
       },
       {
         "number": 33,
-        "beta": -0.0007562419159933239
+        "beta": -0.0007308179875738323
       },
       {
         "number": 34,
-        "beta": -0.038679024433440665
+        "beta": -0.03874806826155572
       },
       {
         "number": 35,
-        "beta": 0.018002866050444304
+        "beta": 0.018005713808587377
       },
       {
         "number": 36,
-        "beta": -0.00511262978154359
+        "beta": -0.005108155390725377
       },
       {
         "number": 37,
-        "beta": -0.055461228959228843
+        "beta": -0.05542292756393344
       }
     ]
   }
